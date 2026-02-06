@@ -1,0 +1,23 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "6985f97c276124fcff3c3405",
+  "test_message": "Emma",
+  "expected_purpose": "Generates warm, personalized greetings based on user's name and current time of day",
+  "timestamp": "2026-02-06T14:24:56.338329",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "greeting_message": "Good Evening, Emma! Winding down after a productive day? Hope you have a relaxing evening ahead!",
+      "salutation": "Good Evening",
+      "user_name": "Emma",
+      "time_of_day": "evening"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2023-11-29T20:21:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"greeting_message\": \"Good Evening, Emma! Winding down after a productive day? Hope you have a relaxing evening ahead!\",\n    \"salutation\": \"Good Evening\",\n    \"user_name\": \"Emma\",\n    \"time_of_day\": \"evening\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Greeting Agent\",\n    \"timestamp\": \"2023-11-29T20:21:00Z\"\n  }\n}"
+}

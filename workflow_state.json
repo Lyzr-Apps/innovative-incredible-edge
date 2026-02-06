@@ -1,0 +1,20 @@
+{
+  "workflow_name": "GreetBot",
+  "workflow_description": "Simple greeting application with a single agent that generates personalized greetings based on user's name and time of day",
+  "agents": [
+    {
+      "agent_id": "6985f97c276124fcff3c3405",
+      "agent_name": "Greeting Agent",
+      "agent_type": "Single",
+      "node_id": "greeting_agent",
+      "description": "Generates warm, personalized greetings based on user's name and current time of day. Creates friendly, engaging messages with appropriate salutations (Good Morning/Afternoon/Evening)",
+      "trigger": "Get Greeting on Main Screen",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.7,
+      "top_p": 0.95
+    }
+  ],
+  "created_at": "2026-02-06T00:00:00.000Z",
+  "status": "active"
+}

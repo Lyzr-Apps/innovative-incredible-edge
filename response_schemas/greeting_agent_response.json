@@ -1,0 +1,49 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "6985f97c276124fcff3c3405",
+  "agent_purpose": "greeting_generator",
+  "description": "Schema for personalized greeting responses with time-aware salutations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "greeting_message": "string",
+      "salutation": "string",
+      "user_name": "string",
+      "time_of_day": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "greeting_message": "Good Evening, Emma! Winding down after a productive day? Hope you have a relaxing evening ahead!",
+      "salutation": "Good Evening",
+      "user_name": "Emma",
+      "time_of_day": "evening"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2023-11-29T20:21:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T14:24:56.339081",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "greeting_message": "Good Evening, Emma! Winding down after a productive day? Hope you have a relaxing evening ahead!",
+      "salutation": "Good Evening",
+      "user_name": "Emma",
+      "time_of_day": "evening"
+    },
+    "metadata": {
+      "agent_name": "Greeting Agent",
+      "timestamp": "2023-11-29T20:21:00Z"
+    }
+  },
+  "test_passed": true
+}
